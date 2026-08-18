@@ -1,0 +1,10 @@
+{
+  "source": "LIVE_CCTV",
+  "status": "offline",
+  "total": 0,
+  "cameras": {
+    "MAIN_ENTRANCE": 0
+  },
+  "timestamp": "2026-08-14 01:49",
+  "detection_mode": "SYNTHETIC (fallback)"
+}

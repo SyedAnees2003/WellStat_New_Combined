@@ -1,0 +1,6242 @@
+[
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 0,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 30,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 1,
+    "frame": 60,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 90,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 4,
+    "frame": 210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 4,
+    "frame": 270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 4,
+    "frame": 390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 4,
+    "frame": 450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 5,
+    "frame": 540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 4,
+    "frame": 600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 5,
+    "frame": 750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 4,
+    "frame": 780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 1,
+    "frame": 810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 4,
+    "frame": 990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 1020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 1050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 1080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 1110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 1140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 3,
+    "frame": 1170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:17",
+    "person_count": 2,
+    "frame": 1200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 1260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 1290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 1320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 1350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 1380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 1440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 1470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 1500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 1530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 3,
+    "frame": 1590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 1620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 3,
+    "frame": 1890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 1920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 3,
+    "frame": 1950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 1980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 3,
+    "frame": 2010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 4,
+    "frame": 2040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 2070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 2100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 2130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 2160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 3,
+    "frame": 2190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 2220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 2250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 2280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 2310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 2340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 2370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 2400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 0,
+    "frame": 2430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 2460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 2490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 2520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 3,
+    "frame": 2550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 2580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 1,
+    "frame": 2610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 4,
+    "frame": 2640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 2,
+    "frame": 2670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:18",
+    "person_count": 3,
+    "frame": 2700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 2730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 4,
+    "frame": 2760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 2790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 2820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 2850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 2880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 2910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 2940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 2970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 4,
+    "frame": 3270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 3870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 3900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 3990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 4020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 4050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 4080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 3,
+    "frame": 4110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 4140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 1,
+    "frame": 4170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:19",
+    "person_count": 2,
+    "frame": 4200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 4230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 4410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 4440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 4500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 4560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 4680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 4710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 4830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 4890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 4920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 4950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 4980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 5070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 5130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 5160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 5190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 1,
+    "frame": 5280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 5310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 5340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 5460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 5,
+    "frame": 5490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 3,
+    "frame": 5550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 4,
+    "frame": 5580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 2,
+    "frame": 5670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:20",
+    "person_count": 5,
+    "frame": 5700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 5730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 5760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 5790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 5820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 5850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 1,
+    "frame": 5880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 5910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 5940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 5970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 6000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 1,
+    "frame": 6060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 4,
+    "frame": 6090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 6210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 4,
+    "frame": 6300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 6330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 6390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 4,
+    "frame": 6450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 5,
+    "frame": 6480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 4,
+    "frame": 6540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 6690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 6720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 1,
+    "frame": 6750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 4,
+    "frame": 6960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 6990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 7020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 7050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 7080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 7110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 7140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 3,
+    "frame": 7170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:21",
+    "person_count": 2,
+    "frame": 7200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 4,
+    "frame": 7290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 4,
+    "frame": 7320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 1,
+    "frame": 7590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 7920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 7980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 4,
+    "frame": 8040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 5,
+    "frame": 8070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 4,
+    "frame": 8100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 1,
+    "frame": 8370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 1,
+    "frame": 8400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 2,
+    "frame": 8430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 1,
+    "frame": 8460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 4,
+    "frame": 8610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 1,
+    "frame": 8640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:22",
+    "person_count": 3,
+    "frame": 8700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 8730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 8760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 8790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 8820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 8850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 8880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 8910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 8940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 8970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 0,
+    "frame": 9120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 0,
+    "frame": 9150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 9300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 9360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 0,
+    "frame": 9510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 0,
+    "frame": 9630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 9660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 0,
+    "frame": 9720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 9780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 9840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 9900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 9930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 9960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 9990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 10020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 2,
+    "frame": 10050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 10080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 10110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 3,
+    "frame": 10140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 0,
+    "frame": 10170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:23",
+    "person_count": 1,
+    "frame": 10200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 0,
+    "frame": 10260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 0,
+    "frame": 10290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 0,
+    "frame": 10470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 0,
+    "frame": 10500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 0,
+    "frame": 10710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 0,
+    "frame": 10800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 10830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 10890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 10980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 11040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 11070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 4,
+    "frame": 11130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 5,
+    "frame": 11160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 6,
+    "frame": 11220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 4,
+    "frame": 11250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 4,
+    "frame": 11280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 11340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 11370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 11400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 4,
+    "frame": 11430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 11520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 11580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 11610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 1,
+    "frame": 11640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 3,
+    "frame": 11670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:24",
+    "person_count": 2,
+    "frame": 11700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 4,
+    "frame": 11730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 11760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 11790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 11820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 11850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 11880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 11910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 4,
+    "frame": 11940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 11970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 1,
+    "frame": 12000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 1,
+    "frame": 12090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 1,
+    "frame": 12150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 1,
+    "frame": 12300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 1,
+    "frame": 12330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 1,
+    "frame": 12420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 1,
+    "frame": 12450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 12870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 12990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 13020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 13050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 3,
+    "frame": 13080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 13110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 2,
+    "frame": 13140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 4,
+    "frame": 13170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:25",
+    "person_count": 4,
+    "frame": 13200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 13260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 13470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 13500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 13530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 13560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 6,
+    "frame": 13590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 13620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 13650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 13680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 13710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 5,
+    "frame": 13740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 5,
+    "frame": 13770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 13800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 13830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 5,
+    "frame": 13860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 5,
+    "frame": 13890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 13920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 13950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 13980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 5,
+    "frame": 14130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 14280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 4,
+    "frame": 14610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 3,
+    "frame": 14640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:26",
+    "person_count": 2,
+    "frame": 14700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 1,
+    "frame": 14730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 14760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 14790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 14820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 14850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 14880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 14910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 14940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 14970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 1,
+    "frame": 15120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 1,
+    "frame": 15210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 1,
+    "frame": 15240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 15330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 1,
+    "frame": 15390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 1,
+    "frame": 15420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 1,
+    "frame": 15480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 15570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 15600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 5,
+    "frame": 15720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 15750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 15810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 15840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 15870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 15960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 15990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 16020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 3,
+    "frame": 16050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 16080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 2,
+    "frame": 16110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 16140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 6,
+    "frame": 16170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:27",
+    "person_count": 4,
+    "frame": 16200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 2,
+    "frame": 16230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 16260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 16290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 1,
+    "frame": 16410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 1,
+    "frame": 16530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 6,
+    "frame": 16650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 16710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 7,
+    "frame": 16770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 16800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 16890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 16920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 16950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 6,
+    "frame": 16980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 6,
+    "frame": 17010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 6,
+    "frame": 17040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 17070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 17100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 17130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 17160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 17190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 17220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 17250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 17280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 17460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 17550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 4,
+    "frame": 17580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 6,
+    "frame": 17610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 6,
+    "frame": 17640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 3,
+    "frame": 17670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:28",
+    "person_count": 5,
+    "frame": 17700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 17730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 2,
+    "frame": 17760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 17790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 17820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 17850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 2,
+    "frame": 17880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 17910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 17940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 17970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 18000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 18030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 18060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 18180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 18210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 2,
+    "frame": 18270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 2,
+    "frame": 18480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 2,
+    "frame": 18510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 2,
+    "frame": 18570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 18660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 18690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 18720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 18750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 2,
+    "frame": 18810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 18840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 18900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 6,
+    "frame": 18960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 18990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 7,
+    "frame": 19020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 19050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 19080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 19110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 5,
+    "frame": 19140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 4,
+    "frame": 19170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:29",
+    "person_count": 3,
+    "frame": 19200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 4,
+    "frame": 19230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 0,
+    "frame": 19290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 1,
+    "frame": 19350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 0,
+    "frame": 19380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 19650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 19680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 19710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 19800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 19890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 1,
+    "frame": 19920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 1,
+    "frame": 19950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 1,
+    "frame": 19980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 1,
+    "frame": 20040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 1,
+    "frame": 20070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 1,
+    "frame": 20250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 4,
+    "frame": 20280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 2,
+    "frame": 20670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:30",
+    "person_count": 3,
+    "frame": 20700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 20730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 20760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 20790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 20820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 20850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 20880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 20910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 20940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 20970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 21150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 21210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 5,
+    "frame": 21360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 21420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 21570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 4,
+    "frame": 21660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 21750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 21780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 21840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 4,
+    "frame": 21870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 4,
+    "frame": 21900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 1,
+    "frame": 21930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 4,
+    "frame": 21960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 4,
+    "frame": 21990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 22020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 22050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 22080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 22110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 22140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 2,
+    "frame": 22170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:31",
+    "person_count": 3,
+    "frame": 22200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 3,
+    "frame": 22230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 22260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 22290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 3,
+    "frame": 22560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 3,
+    "frame": 22590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 3,
+    "frame": 22620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 22650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 22680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 22710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 22740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 22770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 22800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 22830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 22860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 22890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 22920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 22950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 22980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 0,
+    "frame": 23010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 23130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 23190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 23220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 0,
+    "frame": 23250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 23280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 0,
+    "frame": 23310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 0,
+    "frame": 23340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 23400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 4,
+    "frame": 23520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 1,
+    "frame": 23550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 23580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 23610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 2,
+    "frame": 23640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 0,
+    "frame": 23670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:32",
+    "person_count": 0,
+    "frame": 23700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 23730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 23760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 4,
+    "frame": 23790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 5,
+    "frame": 23820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 23850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 23880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 23910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 23940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 3,
+    "frame": 23970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 4,
+    "frame": 24000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 3,
+    "frame": 24030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 3,
+    "frame": 24360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 24690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 24870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 24990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 25020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 0,
+    "frame": 25050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 25080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 25110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 2,
+    "frame": 25140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 25170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:33",
+    "person_count": 1,
+    "frame": 25200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 3,
+    "frame": 25560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 3,
+    "frame": 25590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 4,
+    "frame": 25620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 25860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 3,
+    "frame": 25950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 25980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 26160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 26220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 0,
+    "frame": 26250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 26280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 26310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 3,
+    "frame": 26490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 26550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 26580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 2,
+    "frame": 26670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:34",
+    "person_count": 1,
+    "frame": 26700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 26730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 26760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 26790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 26820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 26850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 26880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 26910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 26940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 26970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 27210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 27240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 27270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 27300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 27420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 27480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 27780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 27810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 27870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 27930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 27960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 27990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 28020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 28050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 28080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 28110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 3,
+    "frame": 28140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 2,
+    "frame": 28170,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:35",
+    "person_count": 1,
+    "frame": 28200,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28230,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28260,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28290,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28320,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 4,
+    "frame": 28350,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28380,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28410,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 5,
+    "frame": 28440,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 28470,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28500,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28530,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28560,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 28590,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 28620,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28650,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 28680,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28710,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 28740,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28770,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28800,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28830,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28860,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28890,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 28920,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 28950,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 28980,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 29010,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 29040,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 29070,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 29100,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29130,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 0,
+    "frame": 29160,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29190,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 29220,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 0,
+    "frame": 29250,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 0,
+    "frame": 29280,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 0,
+    "frame": 29310,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29340,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 29370,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29400,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29430,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 29460,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29490,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 29520,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29550,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29580,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 29610,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 3,
+    "frame": 29640,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 2,
+    "frame": 29670,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:36",
+    "person_count": 1,
+    "frame": 29700,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 29730,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 29760,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 29790,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 29820,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 29850,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 29880,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 29910,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 29940,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 29970,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30000,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30030,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 0,
+    "frame": 30060,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30090,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30120,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30150,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30180,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30210,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30240,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30270,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30300,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30330,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30360,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30390,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30420,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30450,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30480,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30510,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30540,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30570,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30600,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 0,
+    "frame": 30630,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30660,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 0,
+    "frame": 30690,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 0,
+    "frame": 30720,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30750,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30780,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30810,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 0,
+    "frame": 30840,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 30870,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 30900,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30930,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30960,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 30990,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 3,
+    "frame": 31020,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 31050,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 31080,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 31110,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 2,
+    "frame": 31140,
+    "zone": "MAIN_ENTRANCE"
+  },
+  {
+    "timestamp": "2026-08-13 13:37",
+    "person_count": 1,
+    "frame": 31170,
+    "zone": "MAIN_ENTRANCE"
+  }
+]

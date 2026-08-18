@@ -1,0 +1,563 @@
+[
+  {
+    "timestamp": "2026-08-10 14:04",
+    "event_type": "OCCUPANCY_WASTE",
+    "floor": null,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nBuilding-wide\n\nBuilding-wide has only 5 people. HVAC running at 40%.\n\nRecommended action: Recommend reducing AC setpoint.\nEstimated saving: \u20b91,900\n\n2026-08-10 02:04 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:19",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,793 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:19 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:19",
+    "event_type": "OCCUPANCY_WASTE",
+    "floor": null,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nBuilding-wide\n\nBuilding-wide has only 5 people. HVAC running at 40%.\n\nRecommended action: Recommend reducing AC setpoint.\nEstimated saving: \u20b91,900\n\n2026-08-10 02:19 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:34",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,825 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:34 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:34",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,826 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:34 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:50",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,775 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:50 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:50",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,829 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:50 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:50",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,790 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:50 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:50",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,796 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:50 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:50",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,786 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:50 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:51",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,775 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:51 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:51",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,808 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:51 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:51",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,789 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:51 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:54",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,771 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:54 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 14:56",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,777 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 02:56 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 15:15",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,808 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 03:15 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 15:15",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,810 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 03:15 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 15:15",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,773 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 03:15 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 15:15",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,798 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 03:15 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 15:16",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,772 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 03:16 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-10 15:17",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,776 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-10 03:17 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:39",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,789 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 09:39 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:39",
+    "event_type": "OCCUPANCY_WASTE",
+    "floor": null,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nBuilding-wide\n\nBuilding-wide has only 5 people. HVAC running at 40%.\n\nRecommended action: Recommend reducing AC setpoint.\nEstimated saving: \u20b91,900\n\n2026-08-13 09:39 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:46",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,785 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 09:46 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:46",
+    "event_type": "OCCUPANCY_WASTE",
+    "floor": null,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nBuilding-wide\n\nBuilding-wide has only 5 people. HVAC running at 40%.\n\nRecommended action: Recommend reducing AC setpoint.\nEstimated saving: \u20b91,900\n\n2026-08-13 09:46 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:46",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,781 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 09:46 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:46",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,785 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 09:46 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:46",
+    "event_type": "OCCUPANCY_WASTE",
+    "floor": null,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nBuilding-wide\n\nBuilding-wide has only 5 people. HVAC running at 40%.\n\nRecommended action: Recommend reducing AC setpoint.\nEstimated saving: \u20b91,900\n\n2026-08-13 09:46 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 09:47",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,800 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 09:47 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:35",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,796 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:35 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:35",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,810 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:35 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:36",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,801 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:36 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:36",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,828 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:36 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:42",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,817 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:42 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:43",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,806 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:43 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:44",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,823 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:44 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:44",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,814 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:44 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:44",
+    "event_type": "OCCUPANCY_WASTE",
+    "floor": null,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nBuilding-wide\n\nBuilding-wide has only 5 people. HVAC running at 40%.\n\nRecommended action: Recommend reducing AC setpoint.\nEstimated saving: \u20b91,900\n\n2026-08-13 02:44 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:44",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,797 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:44 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:44",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,811 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:44 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:45",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,822 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:45 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:45",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,776 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:45 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:45",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,796 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:45 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:45",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,797 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:45 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:46",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,797 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:46 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:46",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,808 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:46 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:50",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,816 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:50 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-13 14:50",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,787 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-13 02:50 PM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-18 10:18",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,788 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-18 10:18 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-18 10:18",
+    "event_type": "IAQ_CRITICAL",
+    "floor": 2,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nFloor 2\n\nFloor 2 air quality CRITICAL. CO2 at 1,781 ppm.\n\nRecommended action: Immediate ventilation required.\n\n2026-08-18 10:18 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  },
+  {
+    "timestamp": "2026-08-18 10:18",
+    "event_type": "OCCUPANCY_WASTE",
+    "floor": null,
+    "message": "\u26a0\ufe0f WellStat CBP Alert\n\nBuilding-wide\n\nBuilding-wide has only 5 people. HVAC running at 40%.\n\nRecommended action: Recommend reducing AC setpoint.\nEstimated saving: \u20b91,900\n\n2026-08-18 10:18 AM\n\u2014 WellStat Cognitive Building Platform",
+    "channel": "NONE",
+    "success": false,
+    "errors": [
+      "NOTIFY_CHANNEL is set to NONE \u2014 no notification was sent."
+    ]
+  }
+]
