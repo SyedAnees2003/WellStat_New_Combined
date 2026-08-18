@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Loader2, WifiOff, RefreshCw, Building as BuildingIcon, ShieldCheck, LayoutDashboard, Radio, Receipt, Briefcase, ArrowLeft } from 'lucide-react';
+import { Loader2, WifiOff, RefreshCw, Building as BuildingIcon, ShieldCheck, LayoutDashboard, Radio, Receipt, Briefcase, ArrowLeft, ExternalLink } from 'lucide-react';
 import { api, REFRESH_MS, ApiError } from '@/api';
 import type {
   HealthResponse,
@@ -280,7 +280,16 @@ function App() {
                     All Buildings
                   </button>
                   <div className="flex items-center gap-2 text-sm">
-                    <span className="font-bold text-teal-300">{displayTenantName(selectedBuilding.name)}</span>
+                    <a
+                      href="https://well-stat-new-combined-1en7.vercel.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1 font-bold text-teal-300 transition-colors hover:text-teal-100 hover:underline"
+                      title="Open Client Portal"
+                    >
+                      {displayTenantName(selectedBuilding.name)}
+                      <ExternalLink className="h-3.5 w-3.5 opacity-80" />
+                    </a>
                     <span className="text-slate-500">·</span>
                     <span className="text-slate-400">{displayTenantName(selectedBuilding.client)}</span>
                     <span className="text-slate-500">·</span>

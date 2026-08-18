@@ -46,6 +46,7 @@ lerna-debug.log*
 
 # Large Media & AI/ML Model Weights
 *.mp4
+!sample_video.mp4
 *.avi
 *.mov
 *.mkv

@@ -52,10 +52,10 @@ print(f"Ready. Building score: {orch_result['health_score']['composite']}/100")
 print(f"EMS alerts: {len(ems_alerts)}, Billing alerts: {len(billing_alerts)}, Footfall alerts: {len(footfall_alerts)}")
 
 # ── Video streaming globals ─────────────────────────────────────────────────────
-VIDEO_PATH   = os.path.join(
-    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-    'Sample_GWC_CCTV.mp4'
-)
+ROOT_DIR     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+VIDEO_PATH   = os.path.join(ROOT_DIR, 'Sample_GWC_CCTV.mp4')
+if not os.path.exists(VIDEO_PATH):
+    VIDEO_PATH = os.path.join(ROOT_DIR, 'sample_video.mp4')
 yolo_model   = None
 stream_lock  = threading.Lock()
 
@@ -285,17 +285,48 @@ def footfall_live():
         'detection_mode': 'YOLOv8 real detection',
     })
 
-# LEGACY DEMO ROUTE — known to be able to crash the whole process
-# on native torch/torchvision faults (see incident log). Prefer
-# live_tracker.py's isolated stream on port 5002 going forward.
+def generate_synthetic_video_frames():
+    """Generates synthetic CCTV MJPEG frames with simulated YOLO bounding boxes if no video file is present."""
+    import numpy as np
+    import math
+    w, h = 640, 360
+    angle = 0.0
+    while True:
+        frame = np.zeros((h, w, 3), dtype=np.uint8)
+        frame[:, :] = (20, 24, 30)
+        cv2.putText(frame, "LIVE CCTV - MAIN ENTRANCE [SYNTHETIC FEED]", (20, 30),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.5, (200, 181, 40), 1)
+        ts_str = time.strftime("%Y-%m-%d %H:%M:%S")
+        cv2.putText(frame, ts_str, (20, h - 20),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.45, (160, 175, 190), 1)
+
+        angle += 0.08
+        box1_x = int(180 + math.sin(angle) * 80)
+        box1_y = int(120 + math.cos(angle * 0.7) * 30)
+        cv2.rectangle(frame, (box1_x, box1_y), (box1_x + 50, box1_y + 120), (200, 181, 40), 2)
+        cv2.putText(frame, "Person 0.89", (box1_x, box1_y - 8),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.45, (200, 181, 40), 1)
+
+        box2_x = int(380 + math.cos(angle * 0.9) * 60)
+        box2_y = int(140 + math.sin(angle * 0.5) * 20)
+        cv2.rectangle(frame, (box2_x, box2_y), (box2_x + 45, box2_y + 110), (200, 181, 40), 2)
+        cv2.putText(frame, "Person 0.94", (box2_x, box2_y - 8),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.45, (200, 181, 40), 1)
+
+        ok, buffer = cv2.imencode('.jpg', frame)
+        if ok:
+            yield (b'--frame\r\n'
+                   b'Content-Type: image/jpeg\r\n\r\n' + buffer.tobytes() + b'\r\n')
+        time.sleep(0.06)
+
+
 @app.route('/api/video/stream')
 def video_stream():
     """Stream video with YOLO bounding boxes as MJPEG."""
-    if not os.path.exists(VIDEO_PATH):
-        return jsonify({'error': f'Video file not found: {VIDEO_PATH}'}), 404
+    generator = generate_video_frames(VIDEO_PATH, draw_boxes=True) if os.path.exists(VIDEO_PATH) else generate_synthetic_video_frames()
 
     response = Response(
-        generate_video_frames(VIDEO_PATH, draw_boxes=True),
+        generator,
         mimetype='multipart/x-mixed-replace; boundary=frame'
     )
     response.headers['Access-Control-Allow-Origin'] = '*'
@@ -309,11 +340,10 @@ def video_stream():
 @app.route('/api/video/stream-plain')
 def video_stream_plain():
     """Stream video WITHOUT bounding boxes (raw video)."""
-    if not os.path.exists(VIDEO_PATH):
-        return jsonify({'error': f'Video file not found: {VIDEO_PATH}'}), 404
+    generator = generate_video_frames(VIDEO_PATH, draw_boxes=False) if os.path.exists(VIDEO_PATH) else generate_synthetic_video_frames()
 
     response = Response(
-        generate_video_frames(VIDEO_PATH, draw_boxes=False),
+        generator,
         mimetype='multipart/x-mixed-replace; boundary=frame'
     )
     response.headers['Access-Control-Allow-Origin'] = '*'

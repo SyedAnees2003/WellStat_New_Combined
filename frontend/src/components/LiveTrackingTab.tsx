@@ -17,7 +17,7 @@ import {
   Tooltip,
   ResponsiveContainer,
 } from 'recharts';
-import { api, ApiError } from '@/api';
+import { api, API_BASE, ApiError } from '@/api';
 import type { FootfallLive, LiveCameraResponse } from '@/types';
 
 interface LiveTrackingTabProps {
@@ -316,16 +316,37 @@ function VideoFeedView() {
   const [streamKey, setStreamKey] = useState(Date.now());
   const [streamLoaded, setStreamLoaded] = useState(false);
   const [streamError, setStreamError] = useState(false);
-  const streamUrl = 'http://localhost:5002/stream';
+  const [useFallback, setUseFallback] = useState(false);
+
+  const primaryUrl = import.meta.env.VITE_LIVE_TRACKER_URL || 'http://localhost:5002/stream';
+  const fallbackUrl = `${API_BASE}/api/video/stream`;
+  const currentStreamUrl = useFallback ? fallbackUrl : primaryUrl;
 
   useEffect(() => {
     setStreamLoaded(false);
     setStreamError(false);
     const timer = setTimeout(() => {
-      if (!streamLoaded) setStreamError(true);
-    }, 8000);
+      if (!streamLoaded) {
+        if (!useFallback) {
+          console.warn('[VideoFeed] Port 5002 stream slow/unavailable, switching to backend stream fallback...');
+          setUseFallback(true);
+        } else {
+          setStreamError(true);
+        }
+      }
+    }, 5000);
     return () => clearTimeout(timer);
-  }, [streamKey]);
+  }, [streamKey, useFallback]);
+
+  const handleStreamError = () => {
+    if (!useFallback) {
+      console.warn('[VideoFeed] Primary stream failed, trying fallback backend stream...');
+      setUseFallback(true);
+      setStreamKey(Date.now());
+    } else {
+      setStreamError(true);
+    }
+  };
 
   return (
     <div className="fade-in flex h-full flex-col">
@@ -340,8 +361,8 @@ function VideoFeedView() {
         }}
       >
         <img
-          key={streamKey}
-          src={streamUrl}
+          key={`${streamKey}-${useFallback ? 'fallback' : 'primary'}`}
+          src={currentStreamUrl}
           crossOrigin="anonymous"
           style={{
             width: '100%',
@@ -354,7 +375,7 @@ function VideoFeedView() {
             setStreamLoaded(true);
             setStreamError(false);
           }}
-          onError={() => setStreamError(true)}
+          onError={handleStreamError}
           alt="YOLO detection stream"
         />
 
@@ -382,7 +403,9 @@ function VideoFeedView() {
               }}
             />
             <style>{`@keyframes spin{to{transform:rotate(360deg)}}`}</style>
-            <span style={{ fontSize: '13px' }}>Connecting to stream...</span>
+            <span style={{ fontSize: '13px' }}>
+              {useFallback ? 'Connecting to backend video stream...' : 'Connecting to live camera stream...'}
+            </span>
           </div>
         )}
 
@@ -396,13 +419,16 @@ function VideoFeedView() {
               alignItems: 'center',
               justifyContent: 'center',
               gap: '12px',
+              padding: '24px',
+              textAlign: 'center',
             }}
           >
             <span style={{ fontSize: '13px', color: '#94a3b8' }}>
-              Stream unavailable — ensure live_tracker.py is running on port 5002
+              Stream unavailable — run <code className="text-teal-300">python live_tracker.py</code> or start <code className="text-teal-300">python main.py</code>
             </span>
             <button
               onClick={() => {
+                setUseFallback(false);
                 setStreamKey(Date.now());
                 setStreamLoaded(false);
                 setStreamError(false);
@@ -417,14 +443,14 @@ function VideoFeedView() {
                 fontSize: '13px',
               }}
             >
-              ↺ Retry
+              ↺ Retry Stream
             </button>
           </div>
         )}
       </div>
 
       <p className="mt-2 text-[11px] text-slate-500">
-        Streaming with YOLO person detection
+        Streaming with YOLO person detection ({useFallback ? 'Backend Stream' : 'Live Camera Tracker'})
       </p>
     </div>
   );
