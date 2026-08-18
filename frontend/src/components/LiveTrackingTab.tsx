@@ -328,19 +328,19 @@ function VideoFeedView() {
     const timer = setTimeout(() => {
       if (!streamLoaded) {
         if (!useFallback) {
-          console.warn('[VideoFeed] Port 5002 stream slow/unavailable, switching to backend stream fallback...');
+          console.warn('[VideoFeed] Primary stream response slow, trying backend stream...');
           setUseFallback(true);
         } else {
           setStreamError(true);
         }
       }
-    }, 5000);
+    }, 10000);
     return () => clearTimeout(timer);
   }, [streamKey, useFallback]);
 
   const handleStreamError = () => {
     if (!useFallback) {
-      console.warn('[VideoFeed] Primary stream failed, trying fallback backend stream...');
+      console.warn('[VideoFeed] Primary stream failed, trying backend stream...');
       setUseFallback(true);
       setStreamKey(Date.now());
     } else {
@@ -350,6 +350,23 @@ function VideoFeedView() {
 
   return (
     <div className="fade-in flex h-full flex-col">
+      <div className="mb-2 flex items-center justify-between">
+        <span className="text-[11px] text-slate-400">
+          Source: <strong className="text-teal-300">{useFallback ? 'Backend Stream (Port 5001 / Cloud)' : 'Live Tracker (Port 5002)'}</strong>
+        </span>
+        <button
+          onClick={() => {
+            setUseFallback(!useFallback);
+            setStreamKey(Date.now());
+            setStreamLoaded(false);
+            setStreamError(false);
+          }}
+          className="rounded border border-teal-500/30 bg-teal-500/10 px-2 py-0.5 text-[10px] text-teal-300 transition-colors hover:bg-teal-500/20"
+        >
+          Switch to {useFallback ? 'Live Tracker (5002)' : 'Backend Stream (API)'}
+        </button>
+      </div>
+
       <div
         style={{
           position: 'relative',
@@ -363,7 +380,6 @@ function VideoFeedView() {
         <img
           key={`${streamKey}-${useFallback ? 'fallback' : 'primary'}`}
           src={currentStreamUrl}
-          crossOrigin="anonymous"
           style={{
             width: '100%',
             height: 'auto',
@@ -404,7 +420,7 @@ function VideoFeedView() {
             />
             <style>{`@keyframes spin{to{transform:rotate(360deg)}}`}</style>
             <span style={{ fontSize: '13px' }}>
-              {useFallback ? 'Connecting to backend video stream...' : 'Connecting to live camera stream...'}
+              {useFallback ? 'Connecting to backend video stream...' : 'Connecting to live camera tracker (port 5002)...'}
             </span>
           </div>
         )}
@@ -421,30 +437,51 @@ function VideoFeedView() {
               gap: '12px',
               padding: '24px',
               textAlign: 'center',
+              background: 'rgba(15, 23, 42, 0.9)',
             }}
           >
             <span style={{ fontSize: '13px', color: '#94a3b8' }}>
-              Stream unavailable — run <code className="text-teal-300">python live_tracker.py</code> or start <code className="text-teal-300">python main.py</code>
+              Stream unavailable — run <code className="text-teal-300">python main.py</code> or <code className="text-teal-300">python live_tracker.py</code> locally, or wait for Render cloud backend cold start.
             </span>
-            <button
-              onClick={() => {
-                setUseFallback(false);
-                setStreamKey(Date.now());
-                setStreamLoaded(false);
-                setStreamError(false);
-              }}
-              style={{
-                padding: '8px 16px',
-                background: 'transparent',
-                border: '1px solid #28B5C8',
-                color: '#28B5C8',
-                borderRadius: '6px',
-                cursor: 'pointer',
-                fontSize: '13px',
-              }}
-            >
-              ↺ Retry Stream
-            </button>
+            <div className="flex gap-2">
+              <button
+                onClick={() => {
+                  setStreamKey(Date.now());
+                  setStreamLoaded(false);
+                  setStreamError(false);
+                }}
+                style={{
+                  padding: '8px 16px',
+                  background: 'transparent',
+                  border: '1px solid #28B5C8',
+                  color: '#28B5C8',
+                  borderRadius: '6px',
+                  cursor: 'pointer',
+                  fontSize: '13px',
+                }}
+              >
+                ↺ Retry Stream
+              </button>
+              <button
+                onClick={() => {
+                  setUseFallback(!useFallback);
+                  setStreamKey(Date.now());
+                  setStreamLoaded(false);
+                  setStreamError(false);
+                }}
+                style={{
+                  padding: '8px 16px',
+                  background: 'rgba(40,181,200,0.15)',
+                  border: '1px solid rgba(40,181,200,0.4)',
+                  color: '#5eead4',
+                  borderRadius: '6px',
+                  cursor: 'pointer',
+                  fontSize: '13px',
+                }}
+              >
+                Try {useFallback ? 'Port 5002 Stream' : 'Backend Stream'}
+              </button>
+            </div>
           </div>
         )}
       </div>
