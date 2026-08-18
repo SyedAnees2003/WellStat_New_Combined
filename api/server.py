@@ -66,8 +66,11 @@ def get_yolo_model():
     """Lazily loads the YOLO model once and reuses it across streaming requests."""
     global yolo_model
     if yolo_model is None:
+        model_file = os.path.join(ROOT_DIR, 'yolov8n.pt')
+        if not os.path.exists(model_file):
+            model_file = 'yolov8n.pt'
         try:
-            yolo_model = YOLOModel('yolov8n.pt')
+            yolo_model = YOLOModel(model_file)
         except Exception as e:
             print(f"YOLO load failed for streaming: {e}")
     return yolo_model

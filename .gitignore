@@ -51,6 +51,7 @@ lerna-debug.log*
 *.mov
 *.mkv
 *.pt
+!yolov8n.pt
 *.pth
 *.onnx
 *.weights
