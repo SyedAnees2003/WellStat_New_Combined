@@ -23,7 +23,7 @@ import type {
   FootfallSummary,
 } from '@/types';
 
-export const API_BASE = 'http://localhost:5001';
+export const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5001';
 export const REFRESH_MS = 30_000;
 export const VIDEO_STREAM_URL = '/api/video/stream';
 export const VIDEO_STREAM_PLAIN_URL = '/api/video/stream-plain';

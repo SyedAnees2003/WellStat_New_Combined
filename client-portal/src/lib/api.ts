@@ -24,7 +24,7 @@ import type {
   Insight,
 } from '@/data/building';
 
-export const API_BASE = 'http://localhost:5001';
+export const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5001';
 
 const REFRESH_MS = 20000;
 
